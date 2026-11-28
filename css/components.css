@@ -1,0 +1,255 @@
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    z-index: 100;
+    padding: 10px;
+    color: var(--cor-fundo);
+    background-color: var(--cor-cabecalho);
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 10px var(--espacamento-pagina);
+    background-color: var(--cor-cabecalho);
+}
+
+.logo {
+    display: block;
+    width: 100px;
+    height: 100px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: var(--cor-fundo);
+    font-size: 40px;
+    cursor: pointer;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    color: var(--cor-fundo);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--cor-destaque);
+    transition: color 0.3s;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+figure {
+    text-align: center;
+}
+
+figure img {
+    border-radius: 8px;
+}
+
+figcaption {
+    color: var(--cor-secundaria);
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+    padding: var(--espacamento-pagina);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    grid-column: 1 / -1;
+    align-items: center;
+}
+
+.campo label,
+.campo legend {
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+}
+
+.campo-checkbox {
+    grid-template-columns: 180px minmax(0, 1fr);
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.opcoes-checkbox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.campo-checkbox label {
+    width: fit-content;
+    font-weight: normal;
+}
+
+.campo-mensagem {
+    align-items: start;
+}
+
+.formulario button {
+    grid-column: 2;
+    width: fit-content;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #006fca;
+}
+
+.galeria-destaque {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.galeria-destaque figure {
+    margin: 0;
+}
+
+.galeria-destaque img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+footer {
+    width: 100%;
+    margin-top: auto;
+    padding: var(--espacamento-pagina);
+    color: var(--cor-fundo);
+    background-color: var(--cor-cabecalho);
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        background-color: var(--cor-cabecalho);
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .campo,
+    .campo-checkbox,
+    .campo-mensagem {
+        grid-template-columns: 1fr;
+        grid-column: 1;
+    }
+
+    .campo-checkbox legend {
+        float: none;
+        margin-bottom: 8px;
+    }
+
+    .formulario button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .galeria-destaque {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 375px) {
+    :root {
+        --espacamento-pagina: 12px;
+    }
+
+    main {
+        padding-inline: var(--espacamento-pagina);
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    .galeria,
+    .galeria-destaque {
+        grid-template-columns: 1fr;
+    }
+}

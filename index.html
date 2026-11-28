@@ -3,55 +3,141 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Conheça GPGPU e CUDA, suas aplicações, arquitetura e exemplos de computação paralela em GPUs.">
+        <meta name="author" content="Julian da Silva Medeiros">
+        <meta name="robots" content="index, follow">
+        <meta name="theme-color" content="#1a1a1a">
         <title>GPGPU e Computação CUDA</title>
-        <link rel="stylesheet" href="css/modern-normalize.css">
+        <link rel="canonical" href="https://julian-medeiros.github.io/JMTech/">
+
+        <meta property="og:title" content="GPGPU e Computação CUDA">
+        <meta property="og:description" content="Arquitetura CUDA, GPGPU e aplicações práticas da computação paralela em GPUs.">
+        <meta property="og:type" content="website">
+        <meta property="og:locale" content="pt_BR">
+        <meta property="og:image" content="https://julian-medeiros.github.io/JMTech/img/fig1.webp">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="GPGPU e Computação CUDA">
+        <meta name="twitter:description" content="Arquitetura CUDA, GPGPU e aplicações práticas da computação paralela em GPUs.">
+        <meta name="twitter:image" content="https://julian-medeiros.github.io/JMTech/img/fig1.webp">
+
         <link rel="stylesheet" href="css/style.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
     <body>
+        <a class="skip-link" href="#conteudo-principal">Pular para o conteudo</a>
         <header>
             <a href="#introducao">
-                <img src="img/logo.WebP" alt="Logotipo JMTech" class="logo" fetchpriority="high">
+                <img src="img/logo.webp" alt="Logotipo JMTech" class="logo" width="60" height="60" fetchpriority="high">
             </a>
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="menu-icon">&#9776;</label>
-            <nav>
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu">&#9776;</label>
+            <nav aria-label="Navegacao principal">
                 <ul>
                     <li><a href="#introducao">Introdução</a></li>
                     <li><a href="#arquitetura">Arquitetura CUDA</a></li>
-                    <li><a href="#galeria">Galeria Flexbox</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#formulario">Contato</a></li>
+                    <li><a href="#nova-galeria">Mais imagens</a></li>
                     <li><a href="#referencias">Referências</a></li>
                 </ul>
             </nav>
         </header>
-        <main>
+        <main id="conteudo-principal">
             <section id="introducao">
                 <h1>GPGPU e Computação CUDA</h1>      
                 <h2>O que é GPGPU?</h2>
                 <p>GPGPU significa <em>General-Purpose Computing on Graphics Processing Units</em> (Computação de Propósito Geral em Unidades de Processamento Gráfico). Tradicionalmente, as GPUs eram projetadas exclusivamente para renderizar gráficos. Com a GPGPU, os desenvolvedores podem utilizar o imenso poder de processamento paralelo das placas de vídeo para resolver problemas complexos de computação, como simulações físicas, inteligência artificial e processamento de dados científicos.</p>    
                 <figure>
-                    <img src="img/fig1.WebP" alt="Diagrama comparativo mostrando os múltiplos núcleos de uma GPU" fetchpriority="high">
+                    <img src="img/fig1.webp" alt="Diagrama comparativo mostrando os múltiplos núcleos de uma GPU" width="900" height="500" fetchpriority="high">
                     <figcaption>Figura 1: Comparação de núcleos entre CPU e GPU.</figcaption>
                 </figure>
-                <h2 id="arquitetura">Arquitetura CUDA</h2>
+            </section>
+            <section id="arquitetura">
+                <h2>Arquitetura CUDA</h2>
                 <p>CUDA (<em>Compute Unified Device Architecture</em>) é uma plataforma de computação paralela e um modelo de programação criado pela NVIDIA. Ela permite que os desenvolvedores de software utilizem uma GPU habilitada para CUDA para processamento de propósito geral. O CUDA fornece acesso direto ao conjunto de instruções virtuais da GPU e aos elementos de computação paralela.</p>
                 <figure>
-                    <img src="img/fig2.WebP" alt="Exemplo de código em linguagem C utilizando a sintaxe CUDA para processamento paralelo" loading="lazy">
+                    <img src="img/fig2.webp" alt="Exemplo de código em linguagem C utilizando a sintaxe CUDA para processamento paralelo" width="900" height="500" loading="lazy">
                     <figcaption>Figura 2: Exemplo de código CUDA.</figcaption>
                 </figure>
                 <p>A grande vantagem do CUDA é que ele suporta linguagens de programação populares como C, C++ e Fortran, facilitando a vida dos desenvolvedores que não precisam aprender linguagens gráficas específicas, como OpenGL ou DirectX, para realizar cálculos matemáticos pesados.</p>
             </section>
             <section id="galeria">
                 <h2>Galeria de Aplicações e Hardware</h2>
-                <div class="galeria-flex">
-                    <img src="img/gal1.WebP" alt="Placa de vídeo NVIDIA moderna utilizada em servidores de Inteligência Artificial" loading="lazy">
-                    <img src="img/gal2.WebP" alt="Data center equipado com milhares de GPUs interligadas" loading="lazy">
-                    <img src="img/gal3.WebP" alt="Pesquisador analisando simulação de fluidos gerada por GPGPU" loading="lazy">
-                    <img src="img/gal4.WebP" alt="Representação gráfica de uma rede neural profunda processada por CUDA" loading="lazy">
+                <div class="galeria">
+                    <img src="img/gal1.webp" alt="Placa de vídeo NVIDIA moderna utilizada em servidores de Inteligência Artificial" width="300" height="300" loading="lazy">
+                    <img src="img/gal2.webp" alt="Data center equipado com milhares de GPUs interligadas" width="300" height="300" loading="lazy">
+                    <img src="img/gal3.webp" alt="Pesquisador analisando simulação de fluidos gerada por GPGPU" width="300" height="300" loading="lazy">
+                    <img src="img/gal4.webp" alt="Representação gráfica de uma rede neural profunda processada por CUDA" width="300" height="300" loading="lazy">
                 </div>
-                <h2 id="referencias">Referências</h2>
+            </section>
+            <section id="formulario">
+                <h2>Solicitar mais informações</h2>
+                <form class="formulario" action="#" method="post">
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" autocomplete="name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="campo">
+                        <label for="nascimento">Data de nascimento</label>
+                        <input type="date" id="nascimento" name="nascimento">
+                    </div>
+                    <div class="campo">
+                        <label for="area">Área de interesse</label>
+                        <select id="area" name="area">
+                            <option value="cuda">CUDA</option>
+                            <option value="ia">Inteligência Artificial</option>
+                            <option value="simulacoes">Simulações</option>
+                            <option value="processamento">Processamento de dados</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="experiencia">Experiência com GPUs</label>
+                        <input type="range" id="experiencia" name="experiencia" min="0" max="10" value="5">
+                    </div>
+                    <fieldset class="campo campo-checkbox">
+                        <legend>Conteúdos desejados</legend>
+                        <div class="opcoes-checkbox">
+                            <label><input type="checkbox" name="conteudo" value="tutoriais"> Tutoriais</label>
+                            <label><input type="checkbox" name="conteudo" value="projetos"> Projetos</label>
+                        </div>
+                    </fieldset>
+                    <div class="campo campo-mensagem">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                    </div>
+                    <button type="submit">Enviar solicitação</button>
+                </form>
+            </section>
+            <section id="nova-galeria">
+                <h2>Aplicações em destaque</h2>
+                <div class="galeria-destaque">
+                    <figure>
+                        <img src="img/ngal1.jpg" alt="Representação dos núcleos de processamento de uma GPU" loading="lazy">
+                        <figcaption>Arquitetura paralela</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/ngal2.jpg" alt="Programação paralela com CUDA" width="300" height="300" loading="lazy">
+                        <figcaption>Programação CUDA</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/ngal3.jpg" alt="Simulação científica acelerada por GPU" width="300" height="300" loading="lazy">
+                        <figcaption>Simulações científicas</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/ngal4.jpg" alt="Rede neural executada em GPU" width="300" height="300" loading="lazy">
+                        <figcaption>Inteligência Artificial</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section id="referencias">
+                <h2>Referências</h2>
                 <ul>
                     <li>NVIDIA. <em>CUDA Zone</em>. Disponível em: <a href="https://developer.nvidia.com/cuda-zone">https://developer.nvidia.com/cuda-zone.</a></li>
                     <li>WIKIPEDIA. <em>General-purpose computing on graphics processing units</em>. Disponível em: <a href="https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units">https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units.</a></li>
