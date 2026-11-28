@@ -10,6 +10,7 @@
         <title>GPGPU e Computação CUDA</title>
         <link rel="icon" type="image/jpg" sizes="32x32" href="./img/favicon-32x32.jpg">
         <link rel="canonical" href="https://julian-medeiros.github.io/JMTech/">
+        <link rel="preload" as="image" href="./img/fig1.jpg" fetchpriority="high">
 
         <meta property="og:title" content="GPGPU e Computação CUDA">
         <meta property="og:description" content="Arquitetura CUDA, GPGPU e aplicações práticas da computação paralela em GPUs.">
@@ -22,7 +23,10 @@
         <meta name="twitter:description" content="Arquitetura CUDA, GPGPU e aplicações práticas da computação paralela em GPUs.">
         <meta name="twitter:image" content="https://julian-medeiros.github.io/JMTech/img/fig1.jpg">
 
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/modern-normalize.css">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/components.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -38,7 +42,7 @@
             <nav aria-label="Navegacao principal">
                 <ul>
                     <li><a href="#introducao">Introdução</a></li>
-                    <li><a href="#arquitetura">Arquitetura CUDA</a></li>
+                    <li><a href="#arquitetura">Arquitetura</a></li>
                     <li><a href="#galeria">Galeria</a></li>
                     <li><a href="#formulario">Contato</a></li>
                     <li><a href="#nova-galeria">Mais imagens</a></li>
@@ -57,10 +61,10 @@
                 </figure>
             </section>
             <section id="arquitetura">
-                <h2>Arquitetura CUDA</h2>
+                <h2>Arquitetura</h2>
                 <p>CUDA (<em>Compute Unified Device Architecture</em>) é uma plataforma de computação paralela e um modelo de programação criado pela NVIDIA. Ela permite que os desenvolvedores de software utilizem uma GPU habilitada para CUDA para processamento de propósito geral. O CUDA fornece acesso direto ao conjunto de instruções virtuais da GPU e aos elementos de computação paralela.</p>
                 <figure>
-                    <img src="./img/fig2.jpg" alt="Exemplo de código em linguagem C utilizando a sintaxe CUDA para processamento paralelo" width="900" height="500" loading="lazy">
+                    <img src="./img/fig2.jpg" alt="Exemplo de código em linguagem C utilizando a sintaxe CUDA para processamento paralelo" width="900" height="500" loading="high">
                     <figcaption>Figura 2: Exemplo de código CUDA.</figcaption>
                 </figure>
                 <p>A grande vantagem do CUDA é que ele suporta linguagens de programação populares como C, C++ e Fortran, facilitando a vida dos desenvolvedores que não precisam aprender linguagens gráficas específicas, como OpenGL ou DirectX, para realizar cálculos matemáticos pesados.</p>
